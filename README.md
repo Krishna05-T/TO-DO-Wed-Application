@@ -1,0 +1,9 @@
+I developed a fully functional To-Do List Application that focuses on efficient task management, real-time progress tracking, and persistent data storage using localStorage. This project provided hands-on experience in building a practical, user-friendly frontend application while strengthening my understanding of core JavaScript concepts.
+
+The application allows users to easily add, edit, and delete tasks using both button clicks and the Enter key for a smoother user experience. Each task can be marked as completed with a checkbox, which automatically updates the interface. A dynamic progress bar visually represents the percentage of completed tasks, while a live task counter displays the number of completed tasks out of the total.
+
+To ensure data persistence, all tasks are stored in the browser using localStorage. This enables users to retain their task list even after refreshing or reopening the application. Additionally, the application includes a celebratory confetti animation that triggers when all tasks are completed, enhancing user engagement. An empty state image is displayed when no tasks are present, providing a clean and intuitive interface. Completed tasks are locked from editing to maintain consistency and prevent accidental changes.
+
+From a technical perspective, this project demonstrates strong implementation of DOM manipulation, event handling (such as click, keydown, and change events), and dynamic UI updates. It also incorporates array operations, JSON-based data serialization, and conditional rendering to manage application state effectively.
+
+Overall, building this project improved my ability to design structured application logic, manage state efficiently, and create interactive user interfaces, making it a valuable step in my frontend development journey.

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <script src="https://kit.fontawesome.com/bfafd58904.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>To Do List</h2>
+
+        <div class="stats-container">
+            <div class="details">
+                <h3>Keep it up!</h3>
+                <div id="progress-bar">
+                    <div id="progress"></div>
+                </div>
+            </div>
+
+            <div class="stats-number">
+                <p id="number">0 / 0</p>
+            </div>
+        </div>
+
+        <div class="input">
+            <input type="text" id="inpt" placeholder="Enter a task">
+            <button id="btn" aria-label="Add Task">
+                <i class="fa-solid fa-plus"></i>
+            </button>
+        </div>
+
+        <img src="bgpic2.png" alt="No tasks" id="emptyImg" height="120">
+
+        <ul id="list-item"></ul>
+    </div>
+
+</body>
+<script src="/To-do-List/script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+</html>
